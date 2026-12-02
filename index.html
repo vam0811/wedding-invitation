@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ritchell &amp; Joriski — Wedding Invitation</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Connected Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-monogram">R <span>&amp;</span> J</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#details">Details</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#attire">Attire</a>
+        <a href="#rsvp" class="nav-rsvp-btn">RSVP</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="host-toggle-btn" id="openHostModalBtn" title="View Guest List & Headcount">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Host View</span>
+          <span class="host-badge" id="navHeadcountBadge">0</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-botanical hero-botanical-left" aria-hidden="true">
+      <svg viewBox="0 0 200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 280C45 210 90 150 160 60" stroke="#7A8B74" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M52 225C30 205 18 180 25 155C48 168 62 195 52 225Z" fill="#7A8B74" fill-opacity="0.18" stroke="#7A8B74" stroke-width="1"/>
+        <path d="M84 182C112 185 138 175 152 152C128 144 102 156 84 182Z" fill="#7A8B74" fill-opacity="0.18" stroke="#7A8B74" stroke-width="1"/>
+        <path d="M114 140C92 120 82 95 90 72C112 84 124 110 114 140Z" fill="#7A8B74" fill-opacity="0.18" stroke="#7A8B74" stroke-width="1"/>
+        <path d="M140 100C165 102 186 92 196 72C174 66 154 78 140 100Z" fill="#C5A059" fill-opacity="0.22" stroke="#C5A059" stroke-width="1"/>
+      </svg>
+    </div>
+    <div class="hero-botanical hero-botanical-right" aria-hidden="true">
+      <svg viewBox="0 0 200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M180 280C155 210 110 150 40 60" stroke="#7A8B74" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M148 225C170 205 182 180 175 155C152 168 138 195 148 225Z" fill="#7A8B74" fill-opacity="0.18" stroke="#7A8B74" stroke-width="1"/>
+        <path d="M116 182C88 185 62 175 48 152C72 144 98 156 116 182Z" fill="#7A8B74" fill-opacity="0.18" stroke="#7A8B74" stroke-width="1"/>
+        <path d="M86 140C108 120 118 95 110 72C88 84 76 110 86 140Z" fill="#7A8B74" fill-opacity="0.18" stroke="#7A8B74" stroke-width="1"/>
+        <path d="M60 100C35 102 14 92 4 72C26 66 46 78 60 100Z" fill="#C5A059" fill-opacity="0.22" stroke="#C5A059" stroke-width="1"/>
+      </svg>
+    </div>
+
+    <div class="hero-content fade-in">
+      <p class="hero-subtitle">TOGETHER WITH THEIR FAMILIES</p>
+      <h1 class="couple-names">
+        Ritchell Molina
+        <span class="ampersand">&amp;</span>
+        Joriski Rox Publico
+      </h1>
+      <div class="divider-gold">
+        <span></span>
+        <i class="diamond"></i>
+        <span></span>
+      </div>
+      <p class="hero-invite-text">
+        Request the honor of your presence as they unite in marriage and celebrate the beginning of their forever.
+      </p>
+      <div class="hero-date-box">
+        <span class="date-label">SAVE THE DATE</span>
+        <p class="date-main">Saturday, October 24, 2026</p>
+        <p class="date-sub">Ceremony at 3:00 PM &bull; Reception to Follow</p>
+      </div>
+      <a href="#rsvp" class="btn-primary">Confirm Attendance (RSVP)</a>
+    </div>
+  </section>
+
+  <!-- Wedding Details Section -->
+  <section class="section details-section" id="details">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">CELEBRATION DETAILS</span>
+        <h2 class="section-title">When &amp; Where</h2>
+        <div class="divider-gold small">
+          <span></span>
+          <i class="diamond"></i>
+          <span></span>
+        </div>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Ceremony Card -->
+        <div class="detail-card">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M10 4h4"/><path d="M4 22V10l8-6 8 6v12"/><path d="M9 22v-6a3 3 0 0 1 6 0v6"/></svg>
+          </div>
+          <h3>The Ceremony</h3>
+          <p class="card-time">3:00 PM &ndash; 4:00 PM</p>
+          <p class="card-venue">St. Joseph Parish Church</p>
+          <p class="card-address">124 Cathedral Avenue, Poblacion District<br />(Editable Venue Location)</p>
+          <a href="#rsvp" class="card-link">Kindly arrive 20 minutes early &rarr;</a>
+        </div>
+
+        <!-- Reception Card -->
+        <div class="detail-card">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22h8"/><path d="M12 15v7"/><path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/></svg>
+          </div>
+          <h3>The Reception</h3>
+          <p class="card-time">5:00 PM &ndash; 10:00 PM</p>
+          <p class="card-venue">The Glasshouse Garden Pavilion</p>
+          <p class="card-address">88 Heritage Boulevard, Vista Hills<br />Dinner, Toasts &amp; Dancing</p>
+          <a href="#rsvp" class="card-link">Reserve your seat below &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order of Events Timeline -->
+  <section class="section schedule-section" id="schedule">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">ORDER OF EVENTS</span>
+        <h2 class="section-title">Wedding Day Timeline</h2>
+        <div class="divider-gold small">
+          <span></span>
+          <i class="diamond"></i>
+          <span></span>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-time">2:30 PM</div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>Guest Arrival &amp; Seating</h4>
+            <p>Welcome refreshments and acoustic strings as guests take their seats.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">3:00 PM</div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>Exchange of Vows</h4>
+            <p>Ritchell &amp; Joriski say "I Do" surrounded by family and loved ones.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">4:30 PM</div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>Cocktail Hour &amp; Portraits</h4>
+            <p>Signature drinks, hors d'oeuvres, and photo opportunities at the pavilion garden.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">6:00 PM</div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>Dinner &amp; First Dance</h4>
+            <p>Celebratory banquet, heartfelt toasts, and evening festivities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dress Code / Attire Section -->
+  <section class="section attire-section" id="attire">
+    <div class="container">
+      <div class="attire-box">
+        <span class="section-eyebrow">DRESS CODE</span>
+        <h2 class="section-title">Formal &amp; Semi-Formal Attire</h2>
+        <p class="attire-desc">
+          We kindly request our guests to dress in our wedding color palette of <strong>Sage Green, Champagne, Warm Ivory, and Soft Gold</strong>.
+        </p>
+        <div class="swatches">
+          <div class="swatch-item">
+            <span class="swatch-circle" style="background-color: #7A8B74;"></span>
+            <span>Sage</span>
+          </div>
+          <div class="swatch-item">
+            <span class="swatch-circle" style="background-color: #C5A059;"></span>
+            <span>Soft Gold</span>
+          </div>
+          <div class="swatch-item">
+            <span class="swatch-circle" style="background-color: #E7DCCB;"></span>
+            <span>Champagne</span>
+          </div>
+          <div class="swatch-item">
+            <span class="swatch-circle" style="background-color: #FAF7F2; border: 1px solid #D5CEC2;"></span>
+            <span>Ivory</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP Confirmation Section -->
+  <section class="section rsvp-section" id="rsvp">
+    <div class="container">
+      <div class="rsvp-wrapper">
+        <div class="section-header">
+          <span class="section-eyebrow">KINDLY RESPOND BY OCTOBER 1, 2026</span>
+          <h2 class="section-title">RSVP &amp; Guest Details</h2>
+          <p class="rsvp-intro">
+            Please confirm whether you will be able to join us and list the <strong>full names of all guests</strong> in your party so we can prepare your seats accurately.
+          </p>
+        </div>
+
+        <form id="rsvpForm" class="rsvp-form" novalidate>
+          <!-- Attendance Radio Cards -->
+          <div class="form-group">
+            <label class="form-label">Will you be attending our wedding? <span class="required">*</span></label>
+            <div class="attendance-options">
+              <label class="attendance-card">
+                <input type="radio" name="attendance" value="Attending" checked />
+                <div class="attendance-card-body">
+                  <span class="attendance-icon">&#10003;</span>
+                  <div>
+                    <strong>Joyfully Accepts</strong>
+                    <small>I/We will be there to celebrate</small>
+                  </div>
+                </div>
+              </label>
+
+              <label class="attendance-card">
+                <input type="radio" name="attendance" value="Not Attending" />
+                <div class="attendance-card-body">
+                  <span class="attendance-icon">&#10005;</span>
+                  <div>
+                    <strong>Regretfully Declines</strong>
+                    <small>Sending love from afar</small>
+                  </div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Primary Guest Full Name -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="primaryFullName" class="form-label">Your Full Name <span class="required">*</span></label>
+              <input
+                type="text"
+                id="primaryFullName"
+                name="primaryFullName"
+                class="form-input"
+                placeholder="e.g., Maria Clara Santos"
+                required
+              />
+              <span class="error-msg" id="primaryNameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contactInfo" class="form-label">Phone Number or Email <span class="optional">(Optional)</span></label>
+              <input
+                type="text"
+                id="contactInfo"
+                name="contactInfo"
+                class="form-input"
+                placeholder="e.g., 0917-123-4567"
+              />
+            </div>
+          </div>
+
+          <!-- Dynamic Attending Fields -->
+          <div id="attendingDetailsBox" class="attending-details-box">
+            <div class="form-group">
+              <label for="guestCount" class="form-label">Total Number of Guests Attending (Including Yourself) <span class="required">*</span></label>
+              <select id="guestCount" name="guestCount" class="form-input form-select">
+                <option value="1" selected>1 Guest (Just Me)</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+              </select>
+              <small class="field-hint">Please provide the full name of each accompanying guest below for the seating chart.</small>
+            </div>
+
+            <!-- Container for Additional Guest Full Name Inputs -->
+            <div id="additionalGuestsContainer" class="additional-guests-container"></div>
+          </div>
+
+          <!-- Optional Message -->
+          <div class="form-group">
+            <label for="guestMessage" class="form-label">Message or Dietary Notes for Ritchell &amp; Joriski <span class="optional">(Optional)</span></label>
+            <textarea
+              id="guestMessage"
+              name="guestMessage"
+              rows="3"
+              class="form-input"
+              placeholder="Write your wishes for the couple or let us know of any allergies..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary btn-submit">Submit Confirmation</button>
+        </form>
+
+        <!-- Confirmation Receipt State (Hidden until submitted) -->
+        <div id="rsvpSuccessState" class="rsvp-success hidden">
+          <div class="success-icon">&#10003;</div>
+          <h3 id="successHeading">Thank You for Confirming!</h3>
+          <p id="successSubtext">Your response has been recorded for Ritchell &amp; Joriski's wedding.</p>
+          <div class="receipt-card" id="receiptDetails"></div>
+          <div class="success-actions">
+            <button type="button" class="btn-secondary" id="submitAnotherBtn">Submit Another Response</button>
+            <button type="button" class="btn-outline" id="viewGuestListFromSuccessBtn">View Host Guest List</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-names">Ritchell Molina &amp; Joriski Rox Publico</p>
+      <p class="footer-date">October 24, 2026 &bull; With Love &amp; Gratitude</p>
+      <button type="button" class="footer-host-link" id="footerHostBtn">Open Invitor / Host Guest Tracker</button>
+    </div>
+  </footer>
+
+  <!-- Host / Invitor Guest Tracker Modal -->
+  <div class="modal-overlay hidden" id="hostModal" role="dialog" aria-modal="true" aria-labelledby="hostModalTitle">
+    <div class="modal-container">
+      <div class="modal-header">
+        <div>
+          <span class="section-eyebrow">INVITOR DASHBOARD</span>
+          <h3 id="hostModalTitle">Confirmed Guest List &amp; Headcount</h3>
+        </div>
+        <button type="button" class="modal-close-btn" id="closeHostModalBtn" aria-label="Close Dashboard">&times;</button>
+      </div>
+
+      <!-- Summary Counters -->
+      <div class="stats-grid">
+        <div class="stat-card highlight">
+          <span class="stat-number" id="statTotalAttending">0</span>
+          <span class="stat-label">Total Attending Headcount</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" id="statAcceptedParties">0</span>
+          <span class="stat-label">Accepted Invitations</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" id="statDeclinedParties">0</span>
+          <span class="stat-label">Declined</span>
+        </div>
+      </div>
+
+      <!-- Controls: Filter & Export -->
+      <div class="tracker-controls">
+        <div class="filter-tabs">
+          <button type="button" class="filter-tab active" data-filter="all">All Responses</button>
+          <button type="button" class="filter-tab" data-filter="Attending">Attending Only</button>
+          <button type="button" class="filter-tab" data-filter="Not Attending">Declined</button>
+        </div>
+        <div class="tracker-actions">
+          <input type="search" id="guestSearchInput" class="search-input" placeholder="Search full name..." />
+          <button type="button" class="btn-export" id="exportCsvBtn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Export CSV
+          </button>
+        </div>
+      </div>
+
+      <!-- Guest Table -->
+      <div class="table-responsive">
+        <table class="guest-table">
+          <thead>
+            <tr>
+              <th>Status</th>
+              <th>Primary Guest &amp; Full Party Names</th>
+              <th>Headcount</th>
+              <th>Contact / Notes</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="guestTableBody">
+            <!-- Populated dynamically via JS -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Connected JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
